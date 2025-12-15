@@ -1,0 +1,63 @@
+body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .navbar-brand, .header-title, .h2 {
+      font-family: 'Chewy', cursive;
+    }
+    .bg-pink {
+      background: rgb(241, 152, 186);
+    }
+    .bg-spink{
+        background: rgb(255, 208, 230);
+    }
+    .bg-logo{
+      background: #f7d5e2;
+    }
+    .hover-scale {
+      transition: transform 0.3s ease;
+    }
+    .hover-scale:hover {
+      transform: scale(1.05);
+    }
+    .ice-cream-card {
+      border: none;
+      transition: all 0.3s ease;
+    }
+    .ice-cream-card:hover {
+      box-shadow: 0 8px 20px rgba(235, 11, 123, 0.3);
+      transform: translateY(-5px);
+    }
+    .badge-promo {
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+    .soft-box {
+    background: #ffe4f0; 
+    border: 2px solid #ffb6d5; 
+    box-shadow: 0 4px 8px rgba(255, 182, 220, 0.3);
+    transition: 0.3s;
+    }
+    .soft-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 6px 14px rgba(255, 150, 200, 0.35);
+    
+    }
+    .category-title {
+        font-weight: bold;
+            font-size: 28px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            color: #d63384;
+        }
+    .menu-card img {
+            height: 350px;
+            object-fit: cover;
+    }
+    .hr-pink {
+        border-top: 3px solid #f48fb1;
+        opacity: 1;
+    }
+
